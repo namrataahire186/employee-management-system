@@ -1,0 +1,153 @@
+.App {
+  text-align: left;
+  background-color: #1a1a1a;
+  color: white;
+  min-height: 100vh;
+  padding: 0px;
+  font-family: 'Great Vibes', cursive;;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #333;
+  border-radius: 8px;
+  display: flex;
+  justify-content: right;
+  padding: 10px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li {
+  color: #c4a54f;         /* 👈 text visible */
+  cursor: pointer;
+  font-weight: bold;
+  padding: 8px 15px;    /* hover area */
+  transition: color 0.3s;
+  position: relative;
+}
+
+.navbar ul li:hover {
+  color: white;       /* 👈 hover color */
+}
+
+/* Heading */
+.hero-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 20px;
+  color: #f0c040;
+  font-size: 40px;
+  opacity: 0;
+  animation: fadeZoom 1.5s ease forwards;
+}  
+
+
+
+
+
+
+@keyframes fadeZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Image container */
+.image-container {
+  p.image-container {
+ 
+  margin: 0;
+  padding: 0;
+}
+}
+
+/* Cake image */
+.cake-img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  display: block;
+  margin: 0;
+}
+
+/* Overlay */
+overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+  border-radius: 15px;
+  color: white;
+  z-index: 2;
+}
+
+/* Caption */
+.caption {
+  font-size: 42px;
+  font-weight: bold;
+   display: flex;          /* same line */
+  align-items: center;    /* vertical center */
+  gap: 12px;               /* thoda space */
+  margin: 0;
+  color: #ffdb6e;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Button */
+.order-btn {
+  padding: 15px 30px;
+  background-color: #f0c040;
+  border: none;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.3s, background-color 0.3s;
+  margin-left: 550px;
+}
+
+.order-btn:hover {
+  background-color: #ffdb6e;
+  transform: scale(1.05);
+}
+
+
+.navbar {
+  position: relative;
+  z-index: 10; /* 👈 navbar sabse upar dikhe */
+}
+
+  .cake-logo
+  {
+     width: 180px; 
+     height: auto;
+  }
+  .cake2
+  {
+    width: 150px;
+    height: auto;
+    display: block;
+  }

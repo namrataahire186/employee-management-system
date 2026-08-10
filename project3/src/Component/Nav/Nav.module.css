@@ -1,0 +1,27 @@
+.nav {
+    width: 100vw; /*Full viewport width */
+    height: 72px;
+    background-color: black; /* Full row background */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box; /* Ensures padding dosen't overflow */
+  
+}
+
+.nav ul {
+    display:flex;
+    gap: 24px;
+    list-style: none;
+    font-weight: 500;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.logo img {
+    height:40px;
+    object-fit: contain;
+}

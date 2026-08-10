@@ -1,0 +1,21 @@
+.footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 16px;
+    z-index: 10; /* ensure links above other elements */
+position: relative;
+}
+
+.footer a {
+  color: #f0c040;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #ffdb6e;
+}
